@@ -1,12 +1,14 @@
 ### Hey there! 👋
 
-I'm [Your Name](https://example.com), a developer based in Your City.
+I'm [Pasindu](https://github.com/whoispasindu), a full stack developer based in Sri Lanka.
 
 I design and build whatever I can imagine.
 
 If an idea pops into my head, chances are I'll build it and ship it.
 
-My main tech stack is React, TypeScript, Tailwind, and Node.js. My favorite tools are VS Code, Figma, and Notion.
+My main tech stack is React, and I work across the whole stack: frontend, backend, and server side.
+
+I'm also interested in competitive programming and algorithms.
 
 I've got a bunch of pinned projects, but my favorite is [My Favorite Project](https://github.com/your-username/your-project).
 
